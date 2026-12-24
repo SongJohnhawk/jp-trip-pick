@@ -10,11 +10,26 @@
   },
   "disclosure": "※ 제휴 링크를 통해 예약 시 일정액의 수수료를 제공받을 수 있습니다.",
   "cities": [
-    { "id": "all", "label": "전체" },
-    { "id": "tokyo", "label": "도쿄" },
-    { "id": "osaka", "label": "오사카" },
-    { "id": "fukuoka", "label": "후쿠오카" },
-    { "id": "sapporo", "label": "삿포로" }
+    {
+      "id": "all",
+      "label": "전체"
+    },
+    {
+      "id": "tokyo",
+      "label": "도쿄"
+    },
+    {
+      "id": "osaka",
+      "label": "오사카"
+    },
+    {
+      "id": "fukuoka",
+      "label": "후쿠오카"
+    },
+    {
+      "id": "sapporo",
+      "label": "삿포로"
+    }
   ],
   "products": [
     {
@@ -244,6 +259,54 @@
       "cta": "항공권 보기",
       "img": "assets/plane.svg",
       "url": "https://kr.trip.com/flights/showfarefirst?dcity=sel&acity=spk&ddate=2027-01-15&rdate=2027-01-18&triptype=rt&class=y&quantity=1&locale=ko-KR&curr=KRW&Allianceid=11735382&SID=338476755&trip_sub1=jpapp_hub_sapporo_flight&trip_sub3=D22236272"
+    },
+    {
+      "id": "tokyo-car",
+      "city": "tokyo",
+      "badge": "렌터카",
+      "title": "도쿄 렌터카 (하네다·나리타 픽업)",
+      "desc": "경차·소형부터 7~8인승 미니밴까지 한 번에 비교. 면허증·여권만 챙기면 공항에서 바로 픽업.",
+      "jpy": null,
+      "price_note": "2027-01-15~18 3일 실검색(1대): 2인승 40,439원~/일 · 4인승 55,294원~ · 밴 78,774원~",
+      "cta": "렌터카 보기",
+      "img": "assets/car.svg",
+      "url": "https://kr.trip.com/carhire/to-japan-78/tokyo-228/?curr=KRW&locale=ko-KR&Allianceid=11735382&SID=338476755&trip_sub3=D22236272&trip_sub1=jpapp_hub_car"
+    },
+    {
+      "id": "osaka-car",
+      "city": "osaka",
+      "badge": "렌터카",
+      "title": "오사카 렌터카 (간사이공항 KIX 픽업)",
+      "desc": "교토·나라·고베까지 차로 자유롭게. 소형 경차부터 가족용 밴까지 실시간 최저가.",
+      "jpy": null,
+      "price_note": "2027-01-15~18 3일 실검색(1대): 2인승 16,742원~/일 · 4인승 34,104원~ · 밴 37,964원~",
+      "cta": "렌터카 보기",
+      "img": "assets/car.svg",
+      "url": "https://kr.trip.com/carhire/to-japan-78/osaka-219/?curr=KRW&locale=ko-KR&Allianceid=11735382&SID=338476755&trip_sub3=D22236272&trip_sub1=jpapp_hub_car"
+    },
+    {
+      "id": "fukuoka-car",
+      "city": "fukuoka",
+      "badge": "렌터카",
+      "title": "후쿠오카 렌터카 (후쿠오카공항 FUK 픽업)",
+      "desc": "유후인·다자이후·벳푸 근교 여행에 편한 렌터카. 소형부터 8인승 밴까지 비교.",
+      "jpy": null,
+      "price_note": "2027-01-15~18 3일 실검색(1대): 2인승 31,272원~/일 · 4인승 51,659원~ · 밴 50,928원~",
+      "cta": "렌터카 보기",
+      "img": "assets/car.svg",
+      "url": "https://kr.trip.com/carhire/to-japan-78/fukuoka-248/?curr=KRW&locale=ko-KR&Allianceid=11735382&SID=338476755&trip_sub3=D22236272&trip_sub1=jpapp_hub_car"
+    },
+    {
+      "id": "sapporo-car",
+      "city": "sapporo",
+      "badge": "렌터카",
+      "title": "삿포로 렌터카 (신치토세공항 CTS 픽업)",
+      "desc": "겨우내 윈터 타이어 장착 차량. 오타루·비에이·스키장 이동에 유리한 4WD·SUV·밴.",
+      "jpy": null,
+      "price_note": "2027-01-15~18 3일 실검색(1대): 2인승 35,591원~/일 · 4인승 37,964원~ · 밴 64,538원~",
+      "cta": "렌터카 보기",
+      "img": "assets/car.svg",
+      "url": "https://kr.trip.com/carhire/to-japan-78/sapporo-641/?curr=KRW&locale=ko-KR&Allianceid=11735382&SID=338476755&trip_sub3=D22236272&trip_sub1=jpapp_hub_car"
     }
   ]
 }
