@@ -131,7 +131,7 @@
   .price .krw{font-weight:800;color:#2563EB}
   @media (prefers-color-scheme: dark){.price .krw{color:#7AA7FF}}
   .price .note{display:block;font-size:11.5px;color:var(--faint);margin-top:1px;line-height:1.4}
-  .card .foot{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:10px}
+  .card .cfoot{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:10px;padding-top:8px;border-top:1px solid var(--line)}
   .card .krwbig{font-size:13px;font-weight:800;color:#2563EB}
   @media (prefers-color-scheme: dark){.card .krwbig{color:#7AA7FF}}
   .cta{flex:none;display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 16px;border-radius:999px;background:var(--coral);color:#fff;font-size:13.5px;font-weight:800;text-decoration:none;box-shadow:0 6px 14px rgba(225,29,72,.22)}
@@ -359,7 +359,7 @@
       var h = document.createElement("h2"); h.className = "title"; h.textContent = p.title;
       var desc = document.createElement("p"); desc.className = "desc"; desc.textContent = p.desc;
 
-      var foot = document.createElement("div"); foot.className = "foot";
+      var foot = document.createElement("div"); foot.className = "cfoot";
       var krwbig = document.createElement("span"); krwbig.className = "krwbig";
       if (p.jpy != null) {
         krwbig.textContent = "¥" + fmt(p.jpy) + " ≈ " + fmt(jpyToKrw(p.jpy)) + "원";
