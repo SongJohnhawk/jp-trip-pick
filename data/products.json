@@ -27,12 +27,44 @@
       "label": "교토"
     },
     {
+      "id": "kobe",
+      "label": "고베"
+    },
+    {
       "id": "nagoya",
       "label": "나고야"
     },
     {
+      "id": "shizuoka",
+      "label": "시즈오카"
+    },
+    {
+      "id": "kanazawa",
+      "label": "가나자와"
+    },
+    {
+      "id": "hiroshima",
+      "label": "히로시마"
+    },
+    {
+      "id": "takamatsu",
+      "label": "다카마쓰"
+    },
+    {
+      "id": "matsuyama",
+      "label": "마쓰야마"
+    },
+    {
       "id": "fukuoka",
       "label": "후쿠오카"
+    },
+    {
+      "id": "yufuin",
+      "label": "유후인"
+    },
+    {
+      "id": "beppu",
+      "label": "벳푸·오이타"
     },
     {
       "id": "nagasaki",
@@ -47,12 +79,12 @@
       "label": "가고시마"
     },
     {
-      "id": "takamatsu",
-      "label": "다카마쓰"
+      "id": "miyazaki",
+      "label": "미야자키"
     },
     {
-      "id": "matsuyama",
-      "label": "마쓰야마"
+      "id": "sendai",
+      "label": "센다이"
     },
     {
       "id": "sapporo",
@@ -703,6 +735,450 @@
       "cta": "렌터카 보기",
       "img": "assets/car.svg",
       "url": "https://kr.trip.com/carhire/to-japan-78/ishigaki-1174/?curr=KRW&locale=ko-KR&Allianceid=11735382&SID=338476755&trip_sub3=D22236272&trip_sub1=jpapp_hub_car"
+    },
+    {
+      "id": "hiroshima-flight",
+      "city": "hiroshima",
+      "badge": "항공권",
+      "title": "서울 → 히로시마(HIJ) 항공권",
+      "desc": "제주항공·대한항공 인천 직항 · 약 1시간 40분. 미야지마·평화공원·오코노미무라 출발점.",
+      "jpy": null,
+      "price_note": "1월 왕복 최저 약 28~30만 원 · 평균 35만 원대 · 직항",
+      "cta": "항공권 보기",
+      "img": "assets/plane.svg",
+      "url": "https://kr.trip.com/flights/showfarefirst?dcity=sel&acity=HIJ&ddate=2027-01-15&rdate=2027-01-18&triptype=rt&class=y&quantity=1&locale=ko-KR&curr=KRW&Allianceid=11735382&SID=338476755&trip_sub3=D22236272&trip_sub1=jpapp_hub_hiroshima_flight"
+    },
+    {
+      "id": "hiroshima-hotel",
+      "city": "hiroshima",
+      "badge": "숙소 최저가",
+      "title": "히로시마역·평화공원 주변 호텔",
+      "desc": "히로시마역 신칸센구치와 원폭돔·평화공원·핫초보리 시내 비즈니스호텔·4성급.",
+      "jpy": null,
+      "price_note": "3박 기준 비즈니스호텔 약 22만 원(1인) · 평균 주중 166,680원",
+      "cta": "호텔 보기",
+      "img": "assets/hotel.svg",
+      "url": "https://kr.trip.com/hotels/list?city=262&checkin=2027-01-15&checkout=2027-01-18&adult=1&crn=1&locale=ko-KR&curr=KRW&Allianceid=11735382&SID=338476755&trip_sub3=D22236272&trip_sub1=jpapp_hub_hiroshima_hotel"
+    },
+    {
+      "id": "hiroshima-car",
+      "city": "hiroshima",
+      "badge": "렌터카",
+      "title": "히로시마 렌터카 (히로시마공항 HIJ 픽업)",
+      "desc": "시내·미야지마는 전차·페리로 충분, 미야지마 외곽·세토내해 드라이브용.",
+      "jpy": null,
+      "price_note": "2027-01-15~18 3일 실검색(1대): 소형 50,895원~/일 · SUV 78,323원~ · 밴 92,372원~",
+      "cta": "렌터카 보기",
+      "img": "assets/car.svg",
+      "url": "https://kr.trip.com/carhire/to-japan-78/hiroshima-262/?curr=KRW&locale=ko-KR&Allianceid=11735382&SID=338476755&trip_sub3=D22236272&trip_sub1=jpapp_hub_car"
+    },
+    {
+      "id": "hiroshima-klookpass",
+      "city": "hiroshima",
+      "badge": "패스·티켓",
+      "title": "클룩 패스 히로시마 (평화기념관+어트랙션 2곳)",
+      "desc": "히로시마 평화기념관 + 인기 어트랙션 2곳 선택 · 30일 유효.",
+      "jpy": null,
+      "price_note": "히로시마 Peace Memorial Museum 티켓 + 어트랙션 선택",
+      "cta": "패스 보기",
+      "img": "assets/tour.svg",
+      "url": "https://tp.media/r?campaign_id=137&marker=823165&p=4110&sub_id=jpapp_hub_hiroshima_klookpass&trs=618114&u=https%3A%2F%2Fwww.klook.com%2Fko%2Factivity%2F126331-klook-pass-hiroshima%2F"
+    },
+    {
+      "id": "hiroshima-jrpass",
+      "city": "hiroshima",
+      "badge": "철도 패스",
+      "title": "JR 간사이·히로시마 에리어 패스 5일",
+      "desc": "신오사카~히로시마 산요 신칸센·재래선·JR 미야지마 페리 5일 무제한.",
+      "jpy": null,
+      "price_note": "5일 · 신오사카~히로시마 신칸센 지정석 포함",
+      "cta": "패스 보기",
+      "img": "assets/pass.svg",
+      "url": "https://tp.media/r?campaign_id=137&marker=823165&p=4110&sub_id=jpapp_hub_hiroshima_jr&trs=618114&u=https%3A%2F%2Fwww.klook.com%2Fko%2Factivity%2F3278-5-day-jr-kansai-hiroshima-area-pass-jr-pass%2F"
+    },
+    {
+      "id": "yufuin-flight",
+      "city": "yufuin",
+      "badge": "항공권",
+      "title": "서울 → 후쿠오카(FUK) 항공권 — 유후인 입구",
+      "desc": "후쿠오카공항 국제선에서 고속버스 유후인호 직행 · 오이타(OIT) 경유도 가능.",
+      "jpy": null,
+      "price_note": "FUK 왕복 평균 30만 원대 · OIT 경유 39만 원대 · 유후인노모리/버스 별도",
+      "cta": "항공권 보기",
+      "img": "assets/plane.svg",
+      "url": "https://kr.trip.com/flights/showfarefirst?dcity=sel&acity=FUK&ddate=2027-01-15&rdate=2027-01-18&triptype=rt&class=y&quantity=1&locale=ko-KR&curr=KRW&Allianceid=11735382&SID=338476755&trip_sub3=D22236272&trip_sub1=jpapp_hub_yufuin_flight"
+    },
+    {
+      "id": "yufuin-hotel",
+      "city": "yufuin",
+      "badge": "숙소 최저가",
+      "title": "유후인 료칸·온천 숙소 (긴린코 주변)",
+      "desc": "긴린코 호수 주변 료칸·온천 숙소 중심 · 비즈니스·게스트하우스 대비 료칸 밀집.",
+      "jpy": null,
+      "price_note": "료칸 1박 32만 원~ · 비즈니스호텔 10만 원대 · 평균 주중 490,723원(료칸 포함)",
+      "cta": "호텔 보기",
+      "img": "assets/onsen.svg",
+      "url": "https://kr.trip.com/hotels/list?city=62275&checkin=2027-01-15&checkout=2027-01-18&adult=1&crn=1&locale=ko-KR&curr=KRW&Allianceid=11735382&SID=338476755&trip_sub3=D22236272&trip_sub1=jpapp_hub_yufuin_hotel"
+    },
+    {
+      "id": "yufuin-car",
+      "city": "yufuin",
+      "badge": "렌터카",
+      "title": "유후인·벳푸 렌터카 (오이타공항 OIT 픽업)",
+      "desc": "중심가·긴린코는 도보, 유후다케·구로카와·고코노에 외곽은 렌터카가 사실상 필수. 유후인·벳푸 공통 OIT 픽업 기준.",
+      "jpy": null,
+      "price_note": "2027-01-15~18 3일 실검색(1대): 소형 37,749원~/일 · SUV 71,753원~ · 밴 68,454원~",
+      "cta": "렌터카 보기",
+      "img": "assets/car.svg",
+      "url": "https://kr.trip.com/carhire/to-japan-78/oita-1286/?curr=KRW&locale=ko-KR&Allianceid=11735382&SID=338476755&trip_sub3=D22236272&trip_sub1=jpapp_hub_car"
+    },
+    {
+      "id": "yufuin-sunq",
+      "city": "yufuin",
+      "badge": "버스 패스",
+      "title": "규슈 산큐패스 (SUNQ 패스) 북부규슈 3일",
+      "desc": "후쿠오카·유후인·벳푸·오이타공항 고속버스·시내버스 자유이용.",
+      "jpy": 10000,
+      "price_note": "북부 3일 10,000엔~ · 전규슈 3일 12,000엔 · 4일 15,000엔",
+      "cta": "패스 보기",
+      "img": "assets/pass.svg",
+      "url": "https://tp.media/r?campaign_id=137&marker=823165&p=4110&sub_id=jpapp_hub_yufuin_sunq&trs=618114&u=https%3A%2F%2Fwww.klook.com%2Fko%2Factivity%2F28320-kyushu-sunq-pass"
+    },
+    {
+      "id": "yufuin-nomori",
+      "city": "yufuin",
+      "badge": "관광 열차",
+      "title": "특급 유후인노모리 (하카타↔유후인)",
+      "desc": "JR 규슈 D&S 관광열차 · 전석 지정석, 1개월 전 오전 10시부터 예약.",
+      "jpy": null,
+      "price_note": "편도 6,130엔(네트 티켓 5,600엔) · 북큐슈 JR 패스 3일 15,000엔",
+      "cta": "예약 보기",
+      "img": "assets/train.svg",
+      "url": "https://tp.media/r?campaign_id=137&marker=823165&p=4110&sub_id=jpapp_hub_yufuin_nomori&trs=618114&u=https%3A%2F%2Fwww.klook.com%2Fko%2Fjapan-rail%2Fyufuin-no-mori%2F"
+    },
+    {
+      "id": "beppu-flight",
+      "city": "beppu",
+      "badge": "항공권",
+      "title": "서울 → 오이타(OIT) 항공권 (벳푸·유후인)",
+      "desc": "제주항공·대한항공 인천 직항 · 오이타공항에서 벳푸역 공항버스 53분 ¥1,600.",
+      "jpy": null,
+      "price_note": "1월 왕복 최저 약 39만 9천 원 · 평균 40만 원대 · 직항",
+      "cta": "항공권 보기",
+      "img": "assets/plane.svg",
+      "url": "https://kr.trip.com/flights/showfarefirst?dcity=sel&acity=OIT&ddate=2027-01-15&rdate=2027-01-18&triptype=rt&class=y&quantity=1&locale=ko-KR&curr=KRW&Allianceid=11735382&SID=338476755&trip_sub3=D22236272&trip_sub1=jpapp_hub_beppu_flight"
+    },
+    {
+      "id": "beppu-hotel",
+      "city": "beppu",
+      "badge": "숙소 최저가",
+      "title": "벳푸 온천호텔·료칸 (벳푸·오이타)",
+      "desc": "벳푸역·기타하마·간나와 지옥 온천가 숙소. 오이타 시내 호텔 포함 검색.",
+      "jpy": null,
+      "price_note": "온천호텔·료칸 1박 8만~16만 원 · 비즈니스 5만 원대",
+      "cta": "호텔 보기",
+      "img": "assets/onsen.svg",
+      "url": "https://kr.trip.com/hotels/list?city=1286&checkin=2027-01-15&checkout=2027-01-18&adult=1&crn=1&locale=ko-KR&curr=KRW&Allianceid=11735382&SID=338476755&trip_sub3=D22236272&trip_sub1=jpapp_hub_beppu_hotel"
+    },
+    {
+      "id": "beppu-car",
+      "city": "beppu",
+      "badge": "렌터카",
+      "title": "벳푸·오이타 렌터카 (오이타공항 OIT 픽업)",
+      "desc": "시내·지옥순례는 가메노이 버스로 충분, 구니사키·사파리 외곽은 렌터카가 편해요.",
+      "jpy": null,
+      "price_note": "2027-01-15~18 3일 실검색(1대): 소형 37,749원~/일 · SUV 71,753원~ · 밴 68,454원~",
+      "cta": "렌터카 보기",
+      "img": "assets/car.svg",
+      "url": "https://kr.trip.com/carhire/to-japan-78/oita-1286/?curr=KRW&locale=ko-KR&Allianceid=11735382&SID=338476755&trip_sub3=D22236272&trip_sub1=jpapp_hub_car"
+    },
+    {
+      "id": "beppu-jigoku",
+      "city": "beppu",
+      "badge": "입장권",
+      "title": "벳푸 지옥 온천 티켓 (지옥순례 7곳)",
+      "desc": "벳푸 지옥순례 입장권 · 바다지옥·피지옥 등 7곳 공통 관람 · QR 교환.",
+      "jpy": 2400,
+      "price_note": "7곳 공통 관람권 2,400엔 · 클룩 할인가",
+      "cta": "티켓 보기",
+      "img": "assets/onsen.svg",
+      "url": "https://tp.media/r?campaign_id=137&marker=823165&p=4110&sub_id=jpapp_hub_beppu_jigoku&trs=618114&u=https%3A%2F%2Fwww.klook.com%2Fko%2Factivity%2F29063-beppu-jigoku-onsen-ticket%2F"
+    },
+    {
+      "id": "miyazaki-flight",
+      "city": "miyazaki",
+      "badge": "항공권",
+      "title": "서울 → 미야자키(KMI) 항공권",
+      "desc": "아시아나 등 인천 직항 · 약 1시간 40분. 공항~미야자키역 JR 400엔 10~15분.",
+      "jpy": null,
+      "price_note": "1월 왕복 최저 약 39만 9천 원 · 평균 40만 원대 · 직항",
+      "cta": "항공권 보기",
+      "img": "assets/plane.svg",
+      "url": "https://kr.trip.com/flights/showfarefirst?dcity=sel&acity=KMI&ddate=2027-01-15&rdate=2027-01-18&triptype=rt&class=y&quantity=1&locale=ko-KR&curr=KRW&Allianceid=11735382&SID=338476755&trip_sub3=D22236272&trip_sub1=jpapp_hub_miyazaki_flight"
+    },
+    {
+      "id": "miyazaki-hotel",
+      "city": "miyazaki",
+      "badge": "숙소 최저가",
+      "title": "미야자키역·다치바나도리·아오시마 호텔",
+      "desc": "미야자키역·다치바나도리 시내 비즈니스호텔, 아오시마·시가이아 리조트.",
+      "jpy": null,
+      "price_note": "3박 기준 비즈니스호텔 약 14만 원(1인)",
+      "cta": "호텔 보기",
+      "img": "assets/hotel.svg",
+      "url": "https://kr.trip.com/hotels/list?city=1779&checkin=2027-01-15&checkout=2027-01-18&adult=1&crn=1&locale=ko-KR&curr=KRW&Allianceid=11735382&SID=338476755&trip_sub3=D22236272&trip_sub1=jpapp_hub_miyazaki_hotel"
+    },
+    {
+      "id": "miyazaki-car",
+      "city": "miyazaki",
+      "badge": "렌터카",
+      "title": "미야자키 렌터카 (미야자키공항 KMI 픽업)",
+      "desc": "아오시마 해안은 버스로 가지만 다카치호·다카치호 신사·니치난 해안 등 외곽은 렌터카가 사실상 필수.",
+      "jpy": null,
+      "price_note": "2027-01-15~18 3일 실검색(1대): 소형 37,749원~/일 · SUV 88,085원~ · 밴 102,403원~",
+      "cta": "렌터카 보기",
+      "img": "assets/car.svg",
+      "url": "https://kr.trip.com/carhire/to-japan-78/miyazaki-1779/?curr=KRW&locale=ko-KR&Allianceid=11735382&SID=338476755&trip_sub3=D22236272&trip_sub1=jpapp_hub_car"
+    },
+    {
+      "id": "miyazaki-takachiho",
+      "city": "miyazaki",
+      "badge": "당일 투어",
+      "title": "다카치호 협곡·가미시키미 신사 당일 투어",
+      "desc": "후쿠오카 출발 · 다카치호 보트 선택 · 가미시키미 구마노마사 신사 포함.",
+      "jpy": null,
+      "price_note": "1일 투어 · 후쿠오카 출발 (미야자키 시내 출발 상품은 별도 확인)",
+      "cta": "투어 보기",
+      "img": "assets/tour.svg",
+      "url": "https://tp.media/r?campaign_id=137&marker=823165&p=4110&sub_id=jpapp_hub_miyazaki_takachiho&trs=618114&u=https%3A%2F%2Fwww.klook.com%2Fko%2Factivity%2F150910-one-day-tour-in-oita-kyushu-visiting-kokura-castle-usa-jingu-shri%2F"
+    },
+    {
+      "id": "sendai-flight",
+      "city": "sendai",
+      "badge": "항공권",
+      "title": "서울 → 센다이(SDJ) 항공권",
+      "desc": "인천 직항 · 센다이공항 액세스선으로 센다이역까지 17~25분 ¥680.",
+      "jpy": null,
+      "price_note": "1월 왕복 최저 약 27~34만 원 · 평균 36만 원대 · 직항",
+      "cta": "항공권 보기",
+      "img": "assets/plane.svg",
+      "url": "https://kr.trip.com/flights/showfarefirst?dcity=sel&acity=SDJ&ddate=2027-01-15&rdate=2027-01-18&triptype=rt&class=y&quantity=1&locale=ko-KR&curr=KRW&Allianceid=11735382&SID=338476755&trip_sub3=D22236272&trip_sub1=jpapp_hub_sendai_flight"
+    },
+    {
+      "id": "sendai-hotel",
+      "city": "sendai",
+      "badge": "숙소 최저가",
+      "title": "센다이역·이치반초 호텔",
+      "desc": "센다이역 서쪽 출구·이치반초 아케이드·고쿠분초 비즈니스호텔.",
+      "jpy": null,
+      "price_note": "3박 기준 비즈니스호텔 약 19만 원(1인) · 평균 주중 131,037원",
+      "cta": "호텔 보기",
+      "img": "assets/hotel.svg",
+      "url": "https://kr.trip.com/hotels/list?city=585&checkin=2027-01-15&checkout=2027-01-18&adult=1&crn=1&locale=ko-KR&curr=KRW&Allianceid=11735382&SID=338476755&trip_sub3=D22236272&trip_sub1=jpapp_hub_sendai_hotel"
+    },
+    {
+      "id": "sendai-car",
+      "city": "sendai",
+      "badge": "렌터카",
+      "title": "센다이 렌터카 (센다이공항 SDJ 픽업)",
+      "desc": "시내·마쓰시마·야마데라 전철·버스로 충분, 오쿠마쓰시마·조게산 외곽용.",
+      "jpy": null,
+      "price_note": "2027-01-15~18 3일 실검색(1대): 소형 56,417원~/일 · SUV 83,882원~ · 밴 97,321원~",
+      "cta": "렌터카 보기",
+      "img": "assets/car.svg",
+      "url": "https://kr.trip.com/carhire/to-japan-78/sendai-585/?curr=KRW&locale=ko-KR&Allianceid=11735382&SID=338476755&trip_sub3=D22236272&trip_sub1=jpapp_hub_car"
+    },
+    {
+      "id": "sendai-jrpass",
+      "city": "sendai",
+      "badge": "철도 패스",
+      "title": "JR 도호쿠-미나미홋카이도 패스 6일",
+      "desc": "도호쿠·홋카이도 신칸센·재래선·센다이공항철도 6일 무제한 · 센다이~마쓰시마·야마데라.",
+      "jpy": null,
+      "price_note": "성인 6일 · 도쿄~신하코다테 신칸센 포함",
+      "cta": "패스 보기",
+      "img": "assets/pass.svg",
+      "url": "https://tp.media/r?campaign_id=137&marker=823165&p=4110&sub_id=jpapp_hub_sendai_jrpass&trs=618114&u=https%3A%2F%2Fwww.klook.com%2Fko%2Factivity%2F9007-flexible-5-day-jr-tohoku-south-hokkaido-rail-pass%2F"
+    },
+    {
+      "id": "shizuoka-flight",
+      "city": "shizuoka",
+      "badge": "항공권",
+      "title": "서울 → 시즈오카(FSZ) 항공권",
+      "desc": "후지산 시즈오카공항(FSZ) · 시즈오카역 리무진버스 50~57분 ¥1,200.",
+      "jpy": null,
+      "price_note": "왕복 최저 약 30~31만 원 · 평균 33만 원대",
+      "cta": "항공권 보기",
+      "img": "assets/plane.svg",
+      "url": "https://kr.trip.com/flights/showfarefirst?dcity=sel&acity=FSZ&ddate=2027-01-15&rdate=2027-01-18&triptype=rt&class=y&quantity=1&locale=ko-KR&curr=KRW&Allianceid=11735382&SID=338476755&trip_sub3=D22236272&trip_sub1=jpapp_hub_shizuoka_flight"
+    },
+    {
+      "id": "shizuoka-hotel",
+      "city": "shizuoka",
+      "badge": "숙소 최저가",
+      "title": "시즈오카역·신시즈오카 호텔",
+      "desc": "시즈오카역·신시즈오카 시내 비즈니스호텔 · 시미즈·유노산 온천 포함.",
+      "jpy": null,
+      "price_note": "3박 기준 비즈니스호텔 약 17만 원(1인)",
+      "cta": "호텔 보기",
+      "img": "assets/hotel.svg",
+      "url": "https://kr.trip.com/hotels/list?city=1176&checkin=2027-01-15&checkout=2027-01-18&adult=1&crn=1&locale=ko-KR&curr=KRW&Allianceid=11735382&SID=338476755&trip_sub3=D22236272&trip_sub1=jpapp_hub_shizuoka_hotel"
+    },
+    {
+      "id": "shizuoka-car",
+      "city": "shizuoka",
+      "badge": "렌터카",
+      "title": "시즈오카 렌터카 (시즈오카공항 FSZ 픽업)",
+      "desc": "후지산·녹차밭·이즈 반도 외곽은 렌터카가 편해요. 공항 1층에 렌터카 데스크.",
+      "jpy": null,
+      "price_note": "2027-01-15~18 3일 실검색(1대): 소형 48,990원~/일 · SUV 68,646원~ · 밴 85,733원~",
+      "cta": "렌터카 보기",
+      "img": "assets/car.svg",
+      "url": "https://kr.trip.com/carhire/to-japan-78/shizuoka-1176/?curr=KRW&locale=ko-KR&Allianceid=11735382&SID=338476755&trip_sub3=D22236272&trip_sub1=jpapp_hub_car"
+    },
+    {
+      "id": "shizuoka-minipass",
+      "city": "shizuoka",
+      "badge": "철도 패스",
+      "title": "Mt. Fuji-Shizuoka Area Tourist Pass Mini 3일",
+      "desc": "JR 재래선·이즈하코네 철도·후지산 버스·스루가만 페리 3일 무제한 (신칸센·공항버스 제외).",
+      "jpy": 6500,
+      "price_note": "어른 6,500엔 · 3일 연속",
+      "cta": "패스 보기",
+      "img": "assets/pass.svg",
+      "url": "https://tp.media/r?campaign_id=137&marker=823165&p=4110&sub_id=jpapp_hub_shizuoka_minipass&trs=618114&u=https%3A%2F%2Fwww.klook.com%2Fko%2Factivity%2F2816-3-day-mt-fuji-shizuoka-area-mini-jr-pass%2F"
+    },
+    {
+      "id": "kanazawa-flight",
+      "city": "kanazawa",
+      "badge": "항공권",
+      "title": "서울 → 고마쓰(KMQ) 항공권 — 가나자와 관문",
+      "desc": "고마쓰공항에서 가나자와역 리무진버스 약 40분 ¥1,400 (예약 불필요).",
+      "jpy": null,
+      "price_note": "1월 왕복 최저 약 35만 원 · 평균 40만 원대 (대한항공·ANA)",
+      "cta": "항공권 보기",
+      "img": "assets/plane.svg",
+      "url": "https://kr.trip.com/flights/showfarefirst?dcity=sel&acity=KMQ&ddate=2027-01-15&rdate=2027-01-18&triptype=rt&class=y&quantity=1&locale=ko-KR&curr=KRW&Allianceid=11735382&SID=338476755&trip_sub3=D22236272&trip_sub1=jpapp_hub_kanazawa_flight"
+    },
+    {
+      "id": "kanazawa-hotel",
+      "city": "kanazawa",
+      "badge": "숙소 최저가",
+      "title": "가나자와역·히가시차야·겐로쿠엔 주변 호텔",
+      "desc": "가나자와역·히가시차야·가타마치·겐로쿠엔 주변 비즈니스호텔·료칸.",
+      "jpy": null,
+      "price_note": "3박 기준 비즈니스호텔 약 20만 원(1인) · 료칸 18만 원대",
+      "cta": "호텔 보기",
+      "img": "assets/hotel.svg",
+      "url": "https://kr.trip.com/hotels/list?city=3663&checkin=2027-01-15&checkout=2027-01-18&adult=1&crn=1&locale=ko-KR&curr=KRW&Allianceid=11735382&SID=338476755&trip_sub3=D22236272&trip_sub1=jpapp_hub_kanazawa_hotel"
+    },
+    {
+      "id": "kanazawa-car",
+      "city": "kanazawa",
+      "badge": "렌터카",
+      "title": "가나자와 렌터카 (고마쓰공항 KMQ 픽업)",
+      "desc": "시내·겐로쿠엔·히가시차야는 보행·버스로 충분, 시라카와고·노토 외곽용.",
+      "jpy": null,
+      "price_note": "2027-01-15~18 3일 실검색(1대): 소형 52,165원~/일 · SUV 82,255원~ · 밴 104,331원~",
+      "cta": "렌터카 보기",
+      "img": "assets/car.svg",
+      "url": "https://kr.trip.com/carhire/to-japan-78/komatsu-1802/?curr=KRW&locale=ko-KR&Allianceid=11735382&SID=338476755&trip_sub3=D22236272&trip_sub1=jpapp_hub_car"
+    },
+    {
+      "id": "kanazawa-hokuriku",
+      "city": "kanazawa",
+      "badge": "철도 패스",
+      "title": "JR 호쿠리쿠 패스 4일",
+      "desc": "호쿠리쿠 신칸센(가나자와~우나즈키온센)·썬더버드·재래선 4일 무제한.",
+      "jpy": null,
+      "price_note": "4일 연속 · 가나자와역 수령",
+      "cta": "패스 보기",
+      "img": "assets/pass.svg",
+      "url": "https://tp.media/r?campaign_id=137&marker=823165&p=4110&sub_id=jpapp_hub_kanazawa_hokuriku&trs=618114&u=https%3A%2F%2Fwww.klook.com%2Fko%2Factivity%2F2773-4-day-jr-hokuriku-area-pass-jr-pass%2F"
+    },
+    {
+      "id": "kobe-flight",
+      "city": "kobe",
+      "badge": "항공권",
+      "title": "서울 → 고베(UKB) 항공권 (또는 KIX 경유)",
+      "desc": "대한항공 인천→고베(UKB) 직항 · KIX 경유 시 리무진버스 약 65분 ¥2,400.",
+      "jpy": null,
+      "price_note": "직항 왕복 평균 38만 원대 · KIX 경유 30만 원대",
+      "cta": "항공권 보기",
+      "img": "assets/plane.svg",
+      "url": "https://kr.trip.com/flights/showfarefirst?dcity=sel&acity=UKB&ddate=2027-01-15&rdate=2027-01-18&triptype=rt&class=y&quantity=1&locale=ko-KR&curr=KRW&Allianceid=11735382&SID=338476755&trip_sub3=D22236272&trip_sub1=jpapp_hub_kobe_flight"
+    },
+    {
+      "id": "kobe-hotel",
+      "city": "kobe",
+      "badge": "숙소 최저가",
+      "title": "산노미야·모토마치·아리마온천 숙소",
+      "desc": "산노미야·모토마치·하버랜드 시내 호텔과 아리마온천 료칸.",
+      "jpy": null,
+      "price_note": "3박 기준 비즈니스호텔 약 21만 원(1인) · 아리마 료칸 19만 원대",
+      "cta": "호텔 보기",
+      "img": "assets/onsen.svg",
+      "url": "https://kr.trip.com/hotels/list?city=423&checkin=2027-01-15&checkout=2027-01-18&adult=1&crn=1&locale=ko-KR&curr=KRW&Allianceid=11735382&SID=338476755&trip_sub3=D22236272&trip_sub1=jpapp_hub_kobe_hotel"
+    },
+    {
+      "id": "kobe-car",
+      "city": "kobe",
+      "badge": "렌터카",
+      "title": "고베 렌터카 (고베공항 UKB 픽업)",
+      "desc": "시내·아리마온천은 전철·버스로 충분, 마야산·아리마 외곽 드라이브용.",
+      "jpy": null,
+      "price_note": "2027-01-15~18 3일 실검색(1대): 소형 45,173원~/일 · SUV 51,122원~ · 밴 66,924원~",
+      "cta": "렌터카 보기",
+      "img": "assets/car.svg",
+      "url": "https://kr.trip.com/carhire/to-japan-78/kobe-423/?curr=KRW&locale=ko-KR&Allianceid=11735382&SID=338476755&trip_sub3=D22236272&trip_sub1=jpapp_hub_car"
+    },
+    {
+      "id": "kobe-rokko",
+      "city": "kobe",
+      "badge": "패스·티켓",
+      "title": "한신 1일 패스 롯코산 세트",
+      "desc": "한신 전철 1일 무제한 + 롯코 케이블카·산조 버스 왕복.",
+      "jpy": null,
+      "price_note": "한신 전철 1일 + 롯코 케이블카·산조 버스 왕복",
+      "cta": "패스 보기",
+      "img": "assets/pass.svg",
+      "url": "https://tp.media/r?campaign_id=137&marker=823165&p=4110&sub_id=jpapp_hub_kobe_rokko&trs=618114&u=https%3A%2F%2Fwww.klook.com%2Fko%2Factivity%2F186587-hanshin-1-day-pass-rokko-mountain-set%2F"
+    },
+    {
+      "id": "kobe-arima",
+      "city": "kobe",
+      "badge": "당일 투어",
+      "title": "아리마 온천 금탕·은탕 논스톱 고속버스 패키지",
+      "desc": "고베 산노미야↔아리마 온천 논스톱 왕복버스 + 금탕·은탕 입장 · 3일 유효.",
+      "jpy": null,
+      "price_note": "성인 왕복버스 + 온천 2곳 입장 (최대 360엔 할인)",
+      "cta": "패스 보기",
+      "img": "assets/tour.svg",
+      "url": "https://tp.media/r?campaign_id=137&marker=823165&p=4110&sub_id=jpapp_hub_kobe_arima&trs=618114&u=https%3A%2F%2Fwww.klook.com%2Fko%2Factivity%2F176847-arima-onsen-kin-no-yu-gin-no-yu-non-stop-expressway-bus-package-adult-round-trip-ticket-from-kobe%2F"
+    },
+    {
+      "id": "beppu-buspass",
+      "city": "beppu",
+      "badge": "버스 패스",
+      "title": "벳푸·유후인 1일 버스 패스 (가메노이 버스)",
+      "desc": "가메노이 버스 1일 무제한 · 미니(벳푸 시내) / 와이드(벳푸+유후인) 선택 · 후쿠오카공항 수령.",
+      "jpy": null,
+      "price_note": "어른 1일 · 미니 1,100엔 / 와이드 1,800엔 상당",
+      "cta": "패스 보기",
+      "img": "assets/pass.svg",
+      "url": "https://tp.media/r?campaign_id=137&marker=823165&p=4110&sub_id=jpapp_hub_beppu_buspass&trs=618114&u=https%3A%2F%2Fwww.klook.com%2Fko%2Factivity%2F86979-beppu-kamenoi-bus-day-pass%2F"
+    },
+    {
+      "id": "kanazawa-thunderbird",
+      "city": "kanazawa",
+      "badge": "특급 열차",
+      "title": "JR 썬더버드 익스프레스 티켓 (오사카/교토↔가나자와)",
+      "desc": "오사카·교토에서 가나자와·도야마·후쿠이로 이동하는 특급 썬더버드.",
+      "jpy": null,
+      "price_note": "편도 · 오사카/교토 ↔ 가나자와 구간",
+      "cta": "티켓 보기",
+      "img": "assets/train.svg",
+      "url": "https://tp.media/r?campaign_id=137&marker=823165&p=4110&sub_id=jpapp_hub_kanazawa_thunderbird&trs=618114&u=https%3A%2F%2Fwww.klook.com%2Fko%2Factivity%2F35522-jr-thunderbird-osaka-kyoto-to-kanazawa%2F"
     }
   ]
 }
