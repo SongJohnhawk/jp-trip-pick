@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<title>JP TRIP PICK — 지금 일본 갈 때 꼭 챙길 추천</title>
+<meta name="description" content="2026 겨울·연말 시즌 일본 여행 필수품: 도쿄·오사카·후쿠오카·삿포로 항공·호텔·교통패스·eSIM 추천과 실시간 원·엔 환율, 원화 환산 가격." />
+<meta property="og:title" content="JP TRIP PICK — 지금 일본 갈 때 꼭 챙길 추천" />
+<meta property="og:description" content="도쿄·오사카·후쿠오카·삿포로 여행 필수품 추천 · 실시간 환율로 원화 환산" />
+<meta property="og:type" content="website" />
+<link rel="icon" href="assets/esim.svg" type="image/svg+xml" />
+<style>
+  :root{
+    --cream:#FFFBF7;
+    --paper:#FFFFFF;
+    --pink:#FFF5F7;
+    --pink-line:#FBD5DD;
+    --sky:#EFF6FF;
+    --sky-line:#CDE0FB;
+    --coral:#E11D48;
+    --coral-soft:#FFE4EA;
+    --navy:#1E293B;
+    --ink:#1E293B;
+    --muted:#64748B;
+    --faint:#94A3B8;
+    --line:#EFE7E1;
+    --chip:#F6F1EC;
+    --shadow:0 10px 30px rgba(30,41,59,.06);
+    --shadow-soft:0 2px 10px rgba(30,41,59,.05);
+    --nav:rgba(255,251,247,.94);
+    --ok:#059669;
+    --warn:#B45309;
+    --warn-bg:#FFF7E6;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --cream:#0F1218;
+      --paper:#181D27;
+      --pink:#2A1C23;
+      --pink-line:#4A2A37;
+      --sky:#14203A;
+      --sky-line:#27406E;
+      --coral:#FB7185;
+      --coral-soft:#3A1C26;
+      --navy:#E2E8F0;
+      --ink:#F1F5F9;
+      --muted:#A3B0C2;
+      --faint:#7C8AA0;
+      --line:#2A3242;
+      --chip:#232B3A;
+      --shadow:0 10px 30px rgba(0,0,0,.35);
+      --shadow-soft:0 2px 10px rgba(0,0,0,.25);
+      --nav:rgba(15,18,24,.95);
+      --ok:#34D399;
+      --warn:#FBBF24;
+      --warn-bg:#2B2110;
+    }
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--cream);color:var(--ink);font-family:Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;font-size:15px;line-height:1.5;word-break:keep-all}
+  a{color:inherit}
+  .page{max-width:1080px;margin:0 auto;padding-bottom:calc(84px + env(safe-area-inset-bottom))}
+
+  /* top bar */
+  .topbar{position:sticky;top:0;z-index:30;background:var(--nav);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top)}
+  .topin{max-width:1080px;margin:0 auto;display:flex;align-items:center;gap:10px;padding:12px 16px}
+  .logo{font-family:Georgia,"Times New Roman","Nanum Myeongjo",serif;font-weight:700;font-size:22px;letter-spacing:.06em;color:var(--ink);text-decoration:none;display:flex;align-items:center;gap:6px;white-space:nowrap}
+  .logo .jp{color:var(--coral)}
+  .logo .flower{font-size:16px}
+  .top-sp{flex:1}
+  .iconbtn{appearance:none;border:1px solid var(--line);background:var(--paper);color:var(--ink);width:44px;height:44px;border-radius:14px;font-size:18px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center}
+  .iconbtn:active{transform:scale(.96)}
+  .searchbox{display:none;padding:0 16px 12px}
+  .searchbox.open{display:block}
+  .searchbox input{width:100%;height:46px;border-radius:14px;border:1.5px solid var(--line);background:var(--paper);color:var(--ink);font:inherit;padding:0 14px}
+  .searchbox input:focus{outline:2px solid var(--coral);outline-offset:1px}
+
+  /* hero */
+  .hero{background:linear-gradient(180deg,var(--pink) 0%,var(--cream) 100%);border-bottom:1px solid var(--line)}
+  .heroin{max-width:1080px;margin:0 auto;padding:26px 16px 20px;text-align:center}
+  .season{display:inline-flex;align-items:center;gap:6px;background:var(--paper);border:1px solid var(--pink-line);color:var(--coral);font-size:12.5px;font-weight:700;padding:6px 13px;border-radius:999px;box-shadow:var(--shadow-soft)}
+  .season i{width:7px;height:7px;border-radius:50%;background:var(--coral);display:inline-block}
+  h1{font-size:29px;line-height:1.25;letter-spacing:-.02em;margin:12px 0 6px;font-weight:800}
+  .sub{color:var(--muted);font-size:14px;margin:0}
+
+  /* fx card */
+  .fxwrap{max-width:1080px;margin:0 auto;padding:0 16px}
+  .fxcard{margin-top:18px;background:var(--sky);border:1px solid var(--sky-line);border-radius:22px;padding:14px 16px;display:flex;flex-direction:column;gap:2px;box-shadow:var(--shadow-soft)}
+  .fx-top{display:flex;align-items:center;gap:8px}
+  .fx-k{font-size:12.5px;font-weight:800;color:#2563EB;letter-spacing:.02em}
+  @media (prefers-color-scheme: dark){.fx-k{color:#7AA7FF}}
+  .fx-badge{display:inline-flex;align-items:center;gap:5px;font-size:11.5px;font-weight:800;padding:3px 9px;border-radius:999px;background:var(--paper);border:1px solid var(--sky-line);color:var(--muted)}
+  .fx-badge.live{color:var(--ok);border-color:transparent;background:var(--paper)}
+  .fx-badge.live i{width:7px;height:7px;border-radius:50%;background:var(--ok);display:inline-block;animation:pulse 1.6s infinite}
+  .fx-badge.static{color:var(--warn);background:var(--warn-bg);border-color:transparent}
+  @keyframes pulse{0%{opacity:1}50%{opacity:.25}100%{opacity:1}}
+  .fx-main{font-size:15px;color:var(--muted);font-weight:600;margin-top:2px}
+  .fx-main b{font-size:28px;font-weight:800;color:var(--ink);letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+  .fx-sub{font-size:12.5px;color:var(--muted)}
+  .fx-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+  .fx-refresh{appearance:none;border:1px solid var(--sky-line);background:var(--paper);color:var(--ink);font:inherit;font-size:12.5px;font-weight:800;border-radius:999px;min-height:40px;padding:0 14px;cursor:pointer}
+  .fx-refresh:active{transform:scale(.97)}
+  .fx-src{font-size:11px;color:var(--faint);margin-top:6px;line-height:1.45}
+
+  /* city tabs */
+  .tabs-wrap{max-width:1080px;margin:0 auto;padding:16px 16px 0}
+  .tabs{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;padding-bottom:2px}
+  .tabs::-webkit-scrollbar{display:none}
+  .tab{flex:none;appearance:none;border:1px solid var(--line);background:var(--paper);color:var(--muted);font:inherit;font-size:14px;font-weight:700;padding:10px 16px;min-height:44px;border-radius:999px;cursor:pointer;transition:background .15s,color .15s,border-color .15s}
+  .tab[aria-pressed="true"]{background:var(--navy);border-color:var(--navy);color:#fff}
+  @media (prefers-color-scheme: dark){.tab[aria-pressed="true"]{color:#0F1218}}
+
+  /* product grid */
+  .grid{max-width:1080px;margin:0 auto;padding:14px 16px 0;display:grid;grid-template-columns:1fr;gap:14px}
+  @media (min-width:720px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  .card{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:12px;display:flex;gap:12px;box-shadow:var(--shadow-soft);transition:transform .08s ease, box-shadow .15s}
+  .card:hover{box-shadow:var(--shadow)}
+  .card .thumb{flex:none;width:96px;height:96px;border-radius:16px;overflow:hidden;background:var(--pink);display:block}
+  .card .thumb img{width:100%;height:100%;display:block}
+  .card .body{flex:1;min-width:0;display:flex;flex-direction:column}
+  .card .title{font-size:16.5px;font-weight:800;letter-spacing:-.01em;margin:1px 0 4px;line-height:1.3}
+  .pillrow{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:5px}
+  .pill{font-size:11.5px;font-weight:700;padding:3px 9px;border-radius:999px;background:var(--pink);color:var(--coral);border:1px solid var(--pink-line);white-space:nowrap}
+  .pill.city{background:var(--sky);color:#2563EB;border-color:var(--sky-line)}
+  @media (prefers-color-scheme: dark){.pill.city{color:#7AA7FF}}
+  .card .desc{font-size:13px;color:var(--muted);margin:0 0 8px;line-height:1.45}
+  .price{font-size:13px;color:var(--muted);margin:auto 0 0}
+  .price .jpy{font-weight:800;color:var(--ink);font-size:14px}
+  .price .krw{font-weight:800;color:#2563EB}
+  @media (prefers-color-scheme: dark){.price .krw{color:#7AA7FF}}
+  .price .note{display:block;font-size:11.5px;color:var(--faint);margin-top:1px;line-height:1.4}
+  .card .foot{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:10px}
+  .card .krwbig{font-size:13px;font-weight:800;color:#2563EB}
+  @media (prefers-color-scheme: dark){.card .krwbig{color:#7AA7FF}}
+  .cta{flex:none;display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 16px;border-radius:999px;background:var(--coral);color:#fff;font-size:13.5px;font-weight:800;text-decoration:none;box-shadow:0 6px 14px rgba(225,29,72,.22)}
+  .cta:active{transform:scale(.97)}
+  @media (prefers-color-scheme: dark){.cta{color:#24070E}}
+  .empty{max-width:1080px;margin:0 auto;padding:30px 16px;text-align:center;color:var(--muted)}
+
+  /* footer */
+  .foot{max-width:1080px;margin:26px auto 0;padding:18px 16px 0;border-top:1px solid var(--line);color:var(--faint);font-size:12px;line-height:1.6}
+  .foot .disc{color:var(--muted);font-weight:600}
+  .foot .meta{margin-top:6px}
+  .foot a{color:var(--muted)}
+
+  /* bottom nav */
+  .bnav{position:fixed;left:0;right:0;bottom:0;z-index:30;background:var(--nav);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom);display:flex;justify-content:space-around;max-width:1080px;margin:0 auto}
+  .bnav a{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;min-height:58px;text-decoration:none;color:var(--muted);font-size:11px;font-weight:700}
+  .bnav a b{font-size:18px;line-height:1;font-weight:400}
+  .bnav a.active{color:var(--coral)}
+
+  .loading{max-width:1080px;margin:0 auto;padding:24px 16px;color:var(--faint);font-size:13px;text-align:center}
+  .err{background:var(--warn-bg);color:var(--warn);border-radius:16px;padding:14px;font-size:13px;font-weight:700;text-align:center}
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header class="topbar">
+    <div class="topin">
+      <a class="logo" href="#top" aria-label="JP TRIP PICK 홈"><span class="jp">JP</span> TRIP PICK <span class="flower" aria-hidden="true">🌸</span></a>
+      <span class="top-sp"></span>
+      <button type="button" class="iconbtn" id="searchToggle" aria-label="검색 열기">🔍</button>
+      <a class="iconbtn" href="#fx" aria-label="환율 보기" style="text-decoration:none">💱</a>
+    </div>
+    <div class="searchbox" id="searchbox">
+      <input type="search" id="searchInput" inputmode="search" placeholder="상품·도시 검색 (예: eSIM, 삿포로, 패스)" aria-label="상품 검색" />
+    </div>
+  </header>
+
+  <section class="hero" id="top">
+    <div class="heroin">
+      <span class="season"><i aria-hidden="true"></i><span id="seasonBadge">2026 겨울·연말 시즌 업데이트</span></span>
+      <h1 id="headline">지금 일본 갈 때 꼭 챙길 추천</h1>
+      <p class="sub" id="subline">JP TRIP PICK이 엄선한 실시간 최저가 여행 필수품</p>
+    </div>
+  </section>
+
+  <div class="fxwrap">
+    <section class="fxcard" id="fx" aria-label="실시간 환율">
+      <div class="fx-top">
+        <span class="fx-k">오늘의 환율</span>
+        <span class="fx-badge" id="fxBadge">불러오는 중…</span>
+      </div>
+      <div class="fx-main">100엔 = <b id="fxRate">823.49</b>원</div>
+      <div class="fx-sub" id="fxSub">기준일 2026-12-24 · 내장 기준값</div>
+      <div class="fx-actions">
+        <button type="button" class="fx-refresh" id="fxRefresh">환율 새로고침</button>
+      </div>
+      <div class="fx-src" id="fxSrc">환율은 페이지를 열 때마다 공개 환율 API에서 자동으로 받아오며, 연결이 안 되면 data/products.json의 기준값으로 표시합니다. 상품의 원화 금액도 이 환율로 다시 계산됩니다.</div>
+    </section>
+  </div>
+
+  <div class="tabs-wrap">
+    <div class="tabs" id="cityTabs" role="group" aria-label="도시 필터"></div>
+  </div>
+
+  <div class="loading" id="loading">상품을 불러오는 중…</div>
+  <main class="grid" id="grid" aria-live="polite"></main>
+  <div class="empty" id="empty" hidden>조건에 맞는 상품이 없어요. 다른 도시나 검색어로 찾아보세요.</div>
+
+  <footer class="foot">
+    <p class="disc" id="disclosure">※ 제휴 링크를 통해 예약 시 일정액의 수수료를 제공받을 수 있습니다.</p>
+    <p class="meta">가격은 실시간 환율로 원화 환산한 참고 금액이며 실제 요금·환율과 다를 수 있습니다. · 데이터 갱신 <span id="updatedAt">2026-12-24</span> · <a href="data/products.json">products.json</a></p>
+  </footer>
+</div>
+
+<nav class="bnav" aria-label="빠른 이동">
+  <a href="#top" class="active"><b aria-hidden="true">🏠</b>홈</a>
+  <a href="#grid"><b aria-hidden="true">🏷️</b>특가</a>
+  <a href="#cityTabs"><b aria-hidden="true">📍</b>도시별</a>
+  <a href="#fx"><b aria-hidden="true">💱</b>환율</a>
+</nav>
+
+<script>
+(function(){
+  "use strict";
+  var FX_PRIMARY = "https://open.er-api.com/v6/latest/JPY";
+  var FX_FALLBACK = "https://api.frankfurter.dev/v1/latest?from=JPY&to=KRW";
+  var DATA_URL = "data/products.json";
+
+  var state = { data: null, city: "all", q: "", rate: 823.49, fxMode: "static", fxMeta: null };
+  var $ = function(id){ return document.getElementById(id); };
+
+  function fmt(n){ return Math.round(n).toLocaleString("ko-KR"); }
+  function fmtRate(n){ return (Math.round(n * 100) / 100).toFixed(2); }
+  function jpyToKrw(jpy){ return jpy * state.rate / 100; }
+
+  function loadData(){
+    return fetch(DATA_URL + "?v=" + Date.now(), { cache: "no-store" })
+      .then(function(r){ if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
+      .then(function(d){ state.data = d; return d; });
+  }
+
+  function applyData(){
+    var d = state.data;
+    state.rate = Number(d.fx.jpy100_krw) || 823.49;
+    $("seasonBadge").textContent = d.season_badge || "시즌 업데이트";
+    $("headline").textContent = d.headline || "지금 일본 갈 때 꼭 챙길 추천";
+    $("subline").textContent = d.sub || "";
+    $("disclosure").textContent = d.disclosure || "※ 제휴 링크를 통해 예약 시 일정액의 수수료를 제공받을 수 있습니다.";
+    $("updatedAt").textContent = d.updated_at || "";
+    buildTabs(d.cities || []);
+    renderFx();
+    renderGrid();
+    var ld = document.createElement("script");
+    ld.type = "application/ld+json";
+    ld.textContent = JSON.stringify({
+      "@context": "https://schema.org",
+      "@type": "ItemList",
+      name: "JP TRIP PICK — " + (d.season_badge || "일본 여행 추천"),
+      itemListElement: (d.products || []).map(function(p, i){
+        return { "@type": "ListItem", position: i + 1, item: { "@type": "Thing", name: p.title, description: p.desc, url: p.url } };
+      })
+    });
+    document.head.appendChild(ld);
+  }
+
+  function buildTabs(cities){
+    var el = $("cityTabs"); el.innerHTML = "";
+    cities.forEach(function(c){
+      var b = document.createElement("button");
+      b.type = "button"; b.className = "tab"; b.textContent = c.label;
+      b.setAttribute("data-city", c.id);
+      b.setAttribute("aria-pressed", state.city === c.id ? "true" : "false");
+      b.addEventListener("click", function(){
+        state.city = c.id;
+        Array.prototype.forEach.call(el.children, function(x){ x.setAttribute("aria-pressed", x === b ? "true" : "false"); });
+        renderGrid();
+      });
+      el.appendChild(b);
+    });
+  }
+
+  function cityLabel(id){
+    var cs = (state.data && state.data.cities) || [];
+    for (var i = 0; i < cs.length; i++){ if (cs[i].id === id) return cs[i].label; }
+    return id;
+  }
+
+  function renderFx(){
+    var d = state.data;
+    $("fxRate").textContent = fmtRate(state.rate);
+    var badge = $("fxBadge");
+    if (state.fxMode === "live" || state.fxMode === "live-fallback") {
+      badge.className = "fx-badge live";
+      badge.innerHTML = '<i aria-hidden="true"></i>실시간';
+      $("fxSub").textContent = "자동 수집 성공 · 상품 원화 환산에 반영 중";
+      $("fxSrc").textContent = (state.fxMode === "live"
+        ? "출처: open.er-api.com (ExchangeRate-API) · "
+        : "출처: api.frankfurter.dev (ECB 기준환율) · ") + state.fxMeta;
+    } else {
+      badge.className = "fx-badge static";
+      badge.textContent = "기준일 정적값";
+      $("fxSub").textContent = "기준일 " + (d.fx.date || d.updated_at) + " · 내장 기준값 " + fmtRate(d.fx.jpy100_krw) + "원";
+      $("fxSrc").textContent = "환율 API에 연결하지 못해 data/products.json에 저장된 기준값으로 표시 중입니다. (" + (d.fx.note || "") + ")";
+    }
+  }
+
+  function fetchFx(){
+    var badge = $("fxBadge"); badge.className = "fx-badge"; badge.textContent = "불러오는 중…";
+    function ok(rate, mode, meta){
+      state.rate = rate; state.fxMode = mode; state.fxMeta = meta;
+      renderFx(); renderGrid();
+    }
+    return fetch(FX_PRIMARY, { cache: "no-store" })
+      .then(function(r){ if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
+      .then(function(j){
+        if (j && j.result === "success" && j.rates && j.rates.KRW) {
+          var t = j.time_last_update_utc ? new Date(j.time_last_update_utc) : new Date();
+          var kst = new Date(t.getTime() + 9 * 3600 * 1000).toISOString().slice(0, 16).replace("T", " ") + " KST";
+          ok(j.rates.KRW * 100, "live", "고시 " + kst);
+        } else { throw new Error("bad payload"); }
+      })
+      .catch(function(){
+        return fetch(FX_FALLBACK, { cache: "no-store" })
+          .then(function(r){ if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
+          .then(function(j){
+            if (j && j.rates && j.rates.KRW) {
+              ok(j.rates.KRW * 100, "live-fallback", "기준일 " + j.date);
+            } else { throw new Error("bad payload"); }
+          })
+          .catch(function(){
+            state.fxMode = "static"; state.fxMeta = null;
+            if (state.data) { state.rate = Number(state.data.fx.jpy100_krw) || 823.49; renderFx(); renderGrid(); }
+          });
+      });
+  }
+
+  function renderGrid(){
+    var d = state.data; if (!d) return;
+    var grid = $("grid"); grid.innerHTML = "";
+    var q = state.q.trim().toLowerCase();
+    var list = (d.products || []).filter(function(p){
+      if (state.city !== "all" && p.city !== "all" && p.city !== state.city) return false;
+      if (q) {
+        var hay = (p.title + " " + p.desc + " " + (p.badge || "") + " " + cityLabel(p.city) + " " + (p.price_note || "")).toLowerCase();
+        if (hay.indexOf(q) < 0) return false;
+      }
+      return true;
+    });
+    $("empty").hidden = list.length > 0;
+    list.forEach(function(p){
+      var card = document.createElement("article"); card.className = "card";
+
+      var a = document.createElement("a"); a.className = "thumb"; a.href = p.url; a.target = "_blank"; a.rel = "noopener sponsored"; a.setAttribute("aria-label", p.title);
+      var img = document.createElement("img"); img.src = p.img; img.alt = ""; img.width = 96; img.height = 96; img.loading = "lazy";
+      a.appendChild(img); card.appendChild(a);
+
+      var body = document.createElement("div"); body.className = "body";
+
+      var pills = document.createElement("div"); pills.className = "pillrow";
+      var pc = document.createElement("span"); pc.className = "pill city"; pc.textContent = cityLabel(p.city);
+      var pb = document.createElement("span"); pb.className = "pill"; pb.textContent = p.badge;
+      pills.appendChild(pc); pills.appendChild(pb);
+
+      var h = document.createElement("h2"); h.className = "title"; h.textContent = p.title;
+      var desc = document.createElement("p"); desc.className = "desc"; desc.textContent = p.desc;
+
+      var foot = document.createElement("div"); foot.className = "foot";
+      var krwbig = document.createElement("span"); krwbig.className = "krwbig";
+      if (p.jpy != null) {
+        krwbig.textContent = "¥" + fmt(p.jpy) + " ≈ " + fmt(jpyToKrw(p.jpy)) + "원";
+      } else {
+        krwbig.textContent = "가격은 예약 페이지 확인";
+      }
+
+      var cta = document.createElement("a"); cta.className = "cta"; cta.href = p.url; cta.target = "_blank"; cta.rel = "noopener sponsored"; cta.textContent = (p.cta || "보기") + " →";
+
+      foot.appendChild(krwbig); foot.appendChild(cta);
+
+      var note = document.createElement("p"); note.className = "price"; note.style.margin = "0";
+      var n = document.createElement("span"); n.className = "note"; n.textContent = p.price_note || "";
+      note.appendChild(n);
+
+      body.appendChild(pills); body.appendChild(h); body.appendChild(desc); body.appendChild(note); body.appendChild(foot);
+      card.appendChild(body);
+      grid.appendChild(card);
+    });
+  }
+
+  /* wire */
+  $("searchToggle").addEventListener("click", function(){
+    var sb = $("searchbox"); sb.classList.toggle("open");
+    if (sb.classList.contains("open")) $("searchInput").focus(); else { $("searchInput").value = ""; state.q = ""; renderGrid(); }
+  });
+  $("searchInput").addEventListener("input", function(e){ state.q = e.target.value || ""; renderGrid(); });
+  $("fxRefresh").addEventListener("click", function(){ fetchFx(); });
+
+  var navLinks = document.querySelectorAll(".bnav a");
+  Array.prototype.forEach.call(navLinks, function(a){
+    a.addEventListener("click", function(){
+      Array.prototype.forEach.call(navLinks, function(x){ x.classList.remove("active"); });
+      a.classList.add("active");
+    });
+  });
+
+  loadData()
+    .then(function(){
+      $("loading").hidden = true;
+      applyData();
+      fetchFx();
+      window.__jpTripPick = { state: state, renderGrid: renderGrid, fetchFx: fetchFx };
+    })
+    .catch(function(err){
+      $("loading").hidden = true;
+      var g = $("grid"); g.innerHTML = '<div class="err">상품 데이터를 불러오지 못했어요. 새로고침해 주세요.</div>';
+      window.__jpTripPick = { error: String(err) };
+    });
+})();
+</script>
+</body>
+</html>

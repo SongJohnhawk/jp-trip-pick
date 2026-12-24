@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://songjohnhawk.github.io/jp-trip-pick/sitemap.xml
